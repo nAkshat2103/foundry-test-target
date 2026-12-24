@@ -7,3 +7,7 @@ def add(a: int, b: int) -> int:
 
 def subtract(a: int, b: int) -> int:
     return a - b
+
+
+def absolute_difference(a: int, b: int) -> int:
+    return abs(a - b)
